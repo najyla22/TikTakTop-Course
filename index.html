@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tik Tak Top Course - Kursus Komputer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Inline untuk page transition */
+        .page-section {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        .page-section.active {
+            display: block;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        /* Form message styles */
+        .form-message {
+            padding: 15px;
+            border-radius: var(--radius);
+            margin-top: 20px;
+            display: none;
+            animation: fadeIn 0.3s ease;
+        }
+        
+        .form-message.success {
+            background-color: rgba(46, 204, 113, 0.1);
+            color: #27ae60;
+            border: 1px solid #2ecc71;
+        }
+        
+        .form-message.error {
+            background-color: rgba(231, 76, 60, 0.1);
+            color: #c0392b;
+            border: 1px solid #e74c3c;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="#" class="logo" data-page="home">
+                    <i class="fas fa-laptop-code"></i>
+                    <span>Tik Tak Top</span>
+                </a>
+                
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#" class="nav-link active" data-page="home">Home</a></li>
+                    <li><a href="#" class="nav-link" data-page="about">About</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link">
+                            Layanan <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <div class="dropdown-menu">
+                            <a href="#" class="dropdown-item" data-page="pendaftaran">Pendaftaran Anggota</a>
+                            <a href="#" class="dropdown-item" data-page="informasi">Informasi Layanan</a>
+                        </div>
+                    </li>
+                    <li><a href="#" class="nav-link" data-page="koleksi">Koleksi</a></li>
+                </ul>
+                
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="page-section active">
+        <div class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Selamat Datang di Tik Tak Top Course</h1>
+                    <p class="hero-subtitle">Lembaga kursus komputer profesional dengan pengajar berpengalaman dan materi terkini untuk mengembangkan skill teknologi Anda.</p>
+                    <div class="hero-buttons">
+                        <a href="#" class="btn btn-primary" data-page="pendaftaran">
+                            <i class="fas fa-user-plus"></i>
+                            Daftar Sekarang
+                        </a>
+                        <a href="#" class="btn btn-secondary" data-page="koleksi">
+                            <i class="fas fa-book-open"></i>
+                            Lihat Kelas
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section features">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Mengapa Memilih Kami?</h2>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Pengajar Profesional</h3>
+                        <p>Diajar oleh instruktur berpengalaman di bidangnya masing-masing.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Materi Terupdate</h3>
+                        <p>Kurikulum selalu diperbarui sesuai perkembangan teknologi terkini.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3>Sertifikat Resmi</h3>
+                        <p>Dapatkan sertifikat yang diakui oleh dunia industri.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Komunitas Aktif</h3>
+                        <p>Bergabung dengan komunitas alumni yang supportive.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer di Home -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <div class="footer-logo">
+                            <i class="fas fa-laptop-code"></i>
+                            <span>Tik Tak Top Course</span>
+                        </div>
+                        <p>Lembaga kursus komputer profesional yang berkomitmen untuk memberikan pendidikan berkualitas sejak 2010.</p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Alamat</h4>
+                        <p><i class="fas fa-map-marker-alt"></i> Jl. Teknologi No. 123</p>
+                        <p>Kota Informatika, Jawa Barat</p>
+                        <p>Indonesia 12345</p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Kontak</h4>
+                        <p><i class="fas fa-phone"></i> (022) 1234-5678</p>
+                        <p><i class="fas fa-envelope"></i> info@tiktaktop.com</p>
+                        <p><i class="fab fa-whatsapp"></i> 0812-3456-7890</p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Media Sosial</h4>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <p>&copy; 2023 Tik Tak Top Course. Semua hak dilindungi.</p>
+                </div>
+            </div>
+        </footer>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="page-section">
+        <div class="section about-page">
+            <div class="container">
+                <div class="page-header">
+                    <h1 class="page-title">Tentang Kami</h1>
+                    <p class="page-subtitle">Berpengalaman lebih dari 10 tahun dalam pendidikan komputer</p>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-image">
+                        <!-- Placeholder image - bisa diganti dengan gambar asli -->
+                        <div style="width: 100%; height: 300px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: var(--radius); display: flex; align-items: center; justify-content: center; color: white;">
+                            <i class="fas fa-laptop-code" style="font-size: 4rem;"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="about-text">
+                        <h2>Sejarah Tik Tak Top Course</h2>
+                        <p>Tik Tak Top Course didirikan pada tahun 2010 dengan visi untuk menyediakan pendidikan komputer berkualitas yang terjangkau bagi masyarakat. Berawal dari sebuah ruangan kecil dengan 3 komputer, kami telah berkembang menjadi lembaga kursus komputer terkemuka di daerah ini.</p>
+                        
+                        <p>Dengan pengalaman lebih dari satu dekade, kami telah meluluskan ribuan siswa yang kini sukses berkarir di berbagai bidang teknologi informasi, baik sebagai web developer, data analyst, desainer grafis, maupun profesional IT lainnya.</p>
+                        
+                        <h3>Visi</h3>
+                        <p>Menjadi pusat pendidikan komputer terdepan yang menghasilkan lulusan berkompeten dan siap bersaing di era digital.</p>
+                        
+                        <h3>Misi</h3>
+                        <ul class="mission-list">
+                            <li><i class="fas fa-check"></i> Menyediakan pendidikan komputer berkualitas dengan kurikulum terkini</li>
+                            <li><i class="fas fa-check"></i> Mengembangkan metode pembelajaran yang efektif dan aplikatif</li>
+                            <li><i class="fas fa-check"></i> Menciptakan lingkungan belajar yang kondusif dan supportive</li>
+                            <li><i class="fas fa-check"></i> Membangun jaringan dengan industri untuk kesempatan karir alumni</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="stats-section">
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="2500">0</div>
+                            <div class="stat-label">Alumni</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="15">0</div>
+                            <div class="stat-label">Program Kursus</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="98">0</div>
+                            <div class="stat-label">Kepuasan Siswa</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="10">0</div>
+                            <div class="stat-label">Tahun Pengalaman</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer di About -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <div class="footer-logo">
+                            <i class="fas fa-laptop-code"></i>
+                            <span>Tik Tak Top Course</span>
+                        </div>
+                        <p>Lembaga kursus komputer profesional yang berkomitmen untuk memberikan pendidikan berkualitas sejak 2010.</p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Alamat</h4>
+                        <p><i class="fas fa-map-marker-alt"></i> Jl. Teknologi No. 123</p>
+                        <p>Kota Informatika, Jawa Barat</p>
+                        <p>Indonesia 12345</p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Kontak</h4>
+                        <p><i class="fas fa-phone"></i> (022) 1234-5678</p>
+                        <p><i class="fas fa-envelope"></i> info@tiktaktop.com</p>
+                        <p><i class="fab fa-whatsapp"></i> 0812-3456-7890</p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Media Sosial</h4>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <p>&copy; 2023 Tik Tak Top Course. Semua hak dilindungi.</p>
+                </div>
+            </div>
+        </footer>
+    </section>
+
+    <!-- PENDAFTARAN SECTION -->
+    <section id="pendaftaran" class="page-section">
+        <div class="section registration-page">
+            <div class="container">
+                <div class="page-header">
+                    <h1 class="page-title">Pendaftaran Anggota</h1>
+                    <p class="page-subtitle">Bergabunglah dengan kami dengan mengisi formulir pendaftaran berikut</p>
+                </div>
+                
+                <div class="registration-container">
+                    <div class="registration-info">
+                        <h3><i class="fas fa-info-circle"></i> Informasi Pendaftaran</h3>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Isi formulir dengan data yang benar</li>
+                            <li><i class="fas fa-check"></i> Data akan diproses dalam 1x24 jam</li>
+                            <li><i class="fas fa-check"></i> Konfirmasi via WhatsApp setelah pendaftaran</li>
+                            <li><i class="fas fa-check"></i> Pembayaran dapat dilakukan setelah konfirmasi</li>
+                        </ul>
+                        
+                        <div class="contact-info">
+                            <h4><i class="fas fa-phone"></i> Butuh Bantuan?</h4>
+                            <p>Hubungi kami di:</p>
+                            <p><strong>WhatsApp:</strong> 0812-3456-7890</p>
+                            <p><strong>Telepon:</strong> (022) 1234-5678</p>
+                        </div>
+                    </div>
+                    
+                    <form id="registrationForm" class="registration-form">
+                        <div class="form-group">
+                            <label for="nama">
+                                <i class="fas fa-user"></i>
+                                Nama Lengkap
+                            </label>
+                            <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="program">
+                                <i class="fas fa-graduation-cap"></i>
+                                Program Kursus
+                            </label>
+                            <select id="program" required>
+                                <option value="">Pilih Program Kursus</option>
+                                <option value="Desain Grafis">Desain Grafis</option>
+                                <option value="Web Programming">Web Programming</option>
+                                <option value="Data Analysis">Data Analysis</option>
+                                <option value="Microsoft Office">Microsoft Office</option>
+                                <option value="Digital Marketing">Digital Marketing</option>
+                                <option value="Python Programming">Python Programming</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="nik">
+                                <i class="fas fa-id-card"></i>
+                                NIK / Nomor Induk Siswa
+                            </label>
+                            <input type="text" id="nik" placeholder="Masukkan NIK atau NIS" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="alamat">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Alamat
+                            </label>
+                            <textarea id="alamat" placeholder="Masukkan alamat lengkap" rows="3" required></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="whatsapp">
+                                <i class="fab fa-whatsapp"></i>
+                                Nomor WhatsApp
+                            </label>
+                            <input type="tel" id="whatsapp" placeholder="08xxxxxxxxxx" required>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i>
+                                Kirim Pendaftaran
+                            </button>
+                            <button type="button" id="resetForm" class="btn btn-secondary">
+                                <i class="fas fa-redo"></i>
+                                Reset Form
+                            </button>
+                        </div>
+                        
+                        <div id="formMessage" class="form-message"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer di Pendaftaran -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <div class="footer-logo">
+                            <i class="fas fa-laptop-code"></i>
+                            <span>Tik Tak Top Course</span>
+                        </div>
+                        <p>Lembaga kursus komputer profesional yang berkomitmen untuk memberikan pendidikan berkualitas sejak 2010.</p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Alamat</h4>
+                        <p><i class="fas fa-map-marker-alt"></i> Jl. Teknologi No. 123</p>
+                        <p>Kota Informatika, Jawa Barat</p>
+                        <p>Indonesia 12345</p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Kontak</h4>
+                        <p><i class="fas fa-phone"></i> (022) 1234-5678</p>
+                        <p><i class="fas fa-envelope"></i> info@tiktaktop.com</p>
+                        <p><i class="fab fa-whatsapp"></i> 0812-3456-7890</p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Media Sosial</h4>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <p>&copy; 2023 Tik Tak Top Course. Semua hak dilindungi.</p>
+                </div>
+            </div>
+        </footer>
+    </section>
+
+    <!-- INFORMASI LAYANAN SECTION -->
+    <section id="informasi" class="page-section">
+        <div class="section services-page">
+            <div class="container">
+                <div class="page-header">
+                    <h1 class="page-title">Informasi Layanan</h1>
+                    <p class="page-subtitle">Layanan yang kami sediakan untuk mendukung pembelajaran Anda</p>
+                </div>
+                
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                        </div>
+                        <h3>Kelas Interaktif</h3>
+                        <p>Belajar dengan metode interaktif dan diskusi dua arah bersama pengajar profesional. Sesi tanya jawab dan praktik langsung.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Sesi live dengan pengajar</li>
+                            <li><i class="fas fa-check"></i> Diskusi kelompok</li>
+                            <li><i class="fas fa-check"></i> Q&A session</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Praktik Langsung</h3>
+                        <p>Sesi praktik langsung dengan perangkat dan software terkini untuk pengalaman belajar optimal dan hands-on experience.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Akses lab komputer</li>
+                            <li><i class="fas fa-check"></i> Software terlisensi</li>
+                            <li><i class="fas fa-check"></i> Proyek nyata</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3>Sertifikasi</h3>
+                        <p>Sertifikat kompetensi yang diakui industri setelah menyelesaikan program kursus dengan nilai memenuhi standar.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Sertifikat resmi</li>
+                            <li><i class="fas fa-check"></i> Diakui industri</li>
+                            <li><i class="fas fa-check"></i> Digital & fisik</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Komunitas Belajar</h3>
+                        <p>Akses ke komunitas alumni untuk berbagi pengalaman, perluasan jaringan profesional, dan kesempatan karir.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check"></i> Grup alumni</li>
+                            <li><i class="fas fa-check"></i> Networking event</li>
+                            <li><i class="fas fa-check"></i> Job opportunity</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="additional-services">
+                    <h2>Layanan Tambahan</h2>
+                    <div class="additional-grid">
+                        <div class="additional-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Konsultasi Pribadi</h4>
+                                <p>Sesi konsultasi one-on-one dengan pengajar untuk membahas materi atau proyek khusus.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="additional-item">
+                            <i class="fas fa-book"></i>
+                            <div>
+                                <h4>Materi Digital</h4>
+                                <p>Akses ke materi pembelajaran digital yang dapat diunduh dan dipelajari kapan saja.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="additional-item">
+                            <i class="fas fa-video"></i>
+                            <div>
+                                <h4>Rekaman Kelas</h4>
+                                <p>Rekaman sesi pembelajaran untuk diulang kembali atau bagi yang berhalangan hadir.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="additional-item">
+                            <i class="fas fa-headset"></i>
+                            <div>
+                                <h4>Support 24/7</h4>
+                                <p>Tim support yang siap membantu melalui WhatsApp untuk pertanyaan teknis.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer di Informasi -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <div class="footer-logo">
+                            <i class="fas fa-laptop-code"></i>
+                            <span>Tik Tak Top Course</span>
+                        </div>
+                        <p>Lembaga kursus komputer profesional yang berkomitmen untuk memberikan pendidikan berkualitas sejak 2010.</p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Alamat</h4>
+                        <p><i class="fas fa-map-marker-alt"></i> Jl. Teknologi No. 123</p>
+                        <p>Kota Informatika, Jawa Barat</p>
+                        <p>Indonesia 12345</p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Kontak</h4>
+                        <p><i class="fas fa-phone"></i> (022) 1234-5678</p>
+                        <p><i class="fas fa-envelope"></i> info@tiktaktop.com</p>
+                        <p><i class="fab fa-whatsapp"></i> 0812-3456-7890</p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Media Sosial</h4>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <p>&copy; 2023 Tik Tak Top Course. Semua hak dilindungi.</p>
+                </div>
+            </div>
+        </footer>
+    </section>
+
+    <!-- KOLEKSI SECTION -->
+    <section id="koleksi" class="page-section">
+        <div class="section courses-page">
+            <div class="container">
+                <div class="page-header">
+                    <h1 class="page-title">Koleksi Kelas</h1>
+                    <p class="page-subtitle">Program kursus yang tersedia di Tik Tak Top</p>
+                </div>
+                
+                <div class="courses-filter">
+                    <button class="filter-btn active" data-filter="all">Semua Kelas</button>
+                    <button class="filter-btn" data-filter="pemula">Pemula</button>
+                    <button class="filter-btn" data-filter="menengah">Menengah</button>
+                    <button class="filter-btn" data-filter="lanjutan">Lanjutan</button>
+                </div>
+                
+                <div class="courses-grid">
+                    <div class="course-card" data-level="pemula">
+                        <div class="course-header">
+                            <h3>Kelas Dasar Web</h3>
+                            <span class="course-tag popular">Populer</span>
+                        </div>
+                        <div class="course-body">
+                            <p>Belajar dasar-dasar pembuatan website menggunakan HTML, CSS, dan JavaScript. Cocok untuk pemula yang ingin memulai karir di web development.</p>
+                            <div class="course-details">
+                                <span><i class="fas fa-clock"></i> 20 Pertemuan</span>
+                                <span><i class="fas fa-user"></i> Pemula</span>
+                                <span><i class="fas fa-money-bill"></i> Rp 1.500.000</span>
+                            </div>
+                            <div class="course-topics">
+                                <span class="topic">HTML</span>
+                                <span class="topic">CSS</span>
+                                <span class="topic">JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <a href="#" class="btn btn-primary" data-page="pendaftaran">Daftar Kelas</a>
+                        </div>
+                    </div>
+                    
+                    <div class="course-card" data-level="pemula">
+                        <div class="course-header">
+                            <h3>Kelas Python Pemula</h3>
+                            <span class="course-tag new">Baru</span>
+                        </div>
+                        <div class="course-body">
+                            <p>Pengenalan pemrograman Python untuk analisis data dan pengembangan aplikasi dasar. Mulai dari sintaks dasar hingga konsep OOP.</p>
+                            <div class="course-details">
+                                <span><i class="fas fa-clock"></i> 24 Pertemuan</span>
+                                <span><i class="fas fa-user"></i> Pemula</span>
+                                <span><i class="fas fa-money-bill"></i> Rp 2.000.000</span>
+                            </div>
+                            <div class="course-topics">
+                                <span class="topic">Python</span>
+                                <span class="topic">Data</span>
+                                <span class="topic">OOP</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <a href="#" class="btn btn-primary" data-page="pendaftaran">Daftar Kelas</a>
+                        </div>
+                    </div>
+                    
+                    <div class="course-card" data-level="menengah">
+                        <div class="course-header">
+                            <h3>Kelas Excel untuk Data</h3>
+                        </div>
+                        <div class="course-body">
+                            <p>Penguasaan Microsoft Excel untuk analisis data, visualisasi, dan pembuatan dashboard profesional. Formula, pivot table, dan macro.</p>
+                            <div class="course-details">
+                                <span><i class="fas fa-clock"></i> 16 Pertemuan</span>
+                                <span><i class="fas fa-user"></i> Menengah</span>
+                                <span><i class="fas fa-money-bill"></i> Rp 1.200.000</span>
+                            </div>
+                            <div class="course-topics">
+                                <span class="topic">Excel</span>
+                                <span class="topic">Formula</span>
+                                <span class="topic">Dashboard</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <a href="#" class="btn btn-primary" data-page="pendaftaran">Daftar Kelas</a>
+                        </div>
+                    </div>
+                    
+                    <div class="course-card" data-level="lanjutan">
+                        <div class="course-header">
+                            <h3>Desain Grafis Professional</h3>
+                        </div>
+                        <div class="course-body">
+                            <p>Pelajari Adobe Photoshop dan Illustrator untuk desain grafis profesional. Mulai dari dasar hingga teknik advanced untuk industri.</p>
+                            <div class="course-details">
+                                <span><i class="fas fa-clock"></i> 30 Pertemuan</span>
+                                <span><i class="fas fa-user"></i> Lanjutan</span>
+                                <span><i class="fas fa-money-bill"></i> Rp 2.500.000</span>
+                            </div>
+                            <div class="course-topics">
+                                <span class="topic">Photoshop</span>
+                                <span class="topic">Illustrator</span>
+                                <span class="topic">Design</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <a href="#" class="btn btn-primary" data-page="pendaftaran">Daftar Kelas</a>
+                        </div>
+                    </div>
+                    
+                    <div class="course-card" data-level="pemula">
+                        <div class="course-header">
+                            <h3>Digital Marketing</h3>
+                        </div>
+                        <div class="course-body">
+                            <p>Strategi pemasaran digital untuk bisnis modern. Pelajari SEO, social media marketing, content marketing, dan analytics.</p>
+                            <div class="course-details">
+                                <span><i class="fas fa-clock"></i> 18 Pertemuan</span>
+                                <span><i class="fas fa-user"></i> Pemula</span>
+                                <span><i class="fas fa-money-bill"></i> Rp 1.800.000</span>
+                            </div>
+                            <div class="course-topics">
+                                <span class="topic">SEO</span>
+                                <span class="topic">Social Media</span>
+                                <span class="topic">Analytics</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <a href="#" class="btn btn-primary" data-page="pendaftaran">Daftar Kelas</a>
+                        </div>
+                    </div>
+                    
+                    <div class="course-card" data-level="menengah">
+                        <div class="course-header">
+                            <h3>Microsoft Office Mastery</h3>
+                        </div>
+                        <div class="course-body">
+                            <p>Penguasaan lengkap Microsoft Office (Word, Excel, PowerPoint) untuk produktivitas kantor dan presentasi profesional.</p>
+                            <div class="course-details">
+                                <span><i class="fas fa-clock"></i> 22 Pertemuan</span>
+                                <span><i class="fas fa-user"></i> Menengah</span>
+                                <span><i class="fas fa-money-bill"></i> Rp 1.600.000</span>
+                            </div>
+                            <div class="course-topics">
+                                <span class="topic">Word</span>
+                                <span class="topic">Excel</span>
+                                <span class="topic">PowerPoint</span>
+                            </div>
+                        </div>
+                        <div class="course-footer">
+                            <a href="#" class="btn btn-primary" data-page="pendaftaran">Daftar Kelas</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer di Koleksi -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <div class="footer-logo">
+                            <i class="fas fa-laptop-code"></i>
+                            <span>Tik Tak Top Course</span>
+                        </div>
+                        <p>Lembaga kursus komputer profesional yang berkomitmen untuk memberikan pendidikan berkualitas sejak 2010.</p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Alamat</h4>
+                        <p><i class="fas fa-map-marker-alt"></i> Jl. Teknologi No. 123</p>
+                        <p>Kota Informatika, Jawa Barat</p>
+                        <p>Indonesia 12345</p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Kontak</h4>
+                        <p><i class="fas fa-phone"></i> (022) 1234-5678</p>
+                        <p><i class="fas fa-envelope"></i> info@tiktaktop.com</p>
+                        <p><i class="fab fa-whatsapp"></i> 0812-3456-7890</p>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Media Sosial</h4>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <p>&copy; 2023 Tik Tak Top Course. Semua hak dilindungi.</p>
+                </div>
+            </div>
+        </footer>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script>
+        // ===== NAVIGATION SYSTEM =====
+        document.addEventListener('DOMContentLoaded', function() {
+            // DOM Elements
+            const menuToggle = document.getElementById('menuToggle');
+            const navMenu = document.getElementById('navMenu');
+            const navLinks = document.querySelectorAll('.nav-link');
+            const dropdownItems = document.querySelectorAll('.dropdown-item');
+            const pageSections = document.querySelectorAll('.page-section');
+            const backToTop = document.getElementById('backToTop');
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const courseCards = document.querySelectorAll('.course-card');
+            const registrationForm = document.getElementById('registrationForm');
+            const resetFormBtn = document.getElementById('resetForm');
+            const formMessage = document.getElementById('formMessage');
+            
+            // ===== PAGE SWITCHING =====
+            function switchPage(pageId) {
+                // Hide all pages
+                pageSections.forEach(section => {
+                    section.classList.remove('active');
+                });
+                
+                // Show target page
+                const targetPage = document.getElementById(pageId);
+                if (targetPage) {
+                    targetPage.classList.add('active');
+                }
+                
+                // Update active nav link
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('data-page') === pageId) {
+                        link.classList.add('active');
+                    }
+                });
+                
+                // Update dropdown items
+                dropdownItems.forEach(item => {
+                    item.classList.remove('active');
+                    if (item.getAttribute('data-page') === pageId) {
+                        item.classList.add('active');
+                    }
+                });
+                
+                // Scroll to top
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+                
+                // Close mobile menu if open
+                if (window.innerWidth <= 768 && navMenu.classList.contains('active')) {
+                    navMenu.classList.remove('active');
+                    menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+                }
+            }
+            
+            // Nav Link Event Listeners
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const pageId = this.getAttribute('data-page');
+                    if (pageId) {
+                        switchPage(pageId);
+                    }
+                });
+            });
+            
+            // Dropdown Item Event Listeners
+            dropdownItems.forEach(item => {
+                item.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const pageId = this.getAttribute('data-page');
+                    if (pageId) {
+                        switchPage(pageId);
+                    }
+                });
+            });
+            
+            // Logo Click Event
+            const logo = document.querySelector('.logo');
+            if (logo) {
+                logo.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    switchPage('home');
+                });
+            }
+            
+            // ===== MOBILE MENU TOGGLE =====
+            if (menuToggle) {
+                menuToggle.addEventListener('click', function() {
+                    navMenu.classList.toggle('active');
+                    if (navMenu.classList.contains('active')) {
+                        this.innerHTML = '<i class="fas fa-times"></i>';
+                    } else {
+                        this.innerHTML = '<i class="fas fa-bars"></i>';
+                    }
+                });
+            }
+            
+            // Close mobile menu when clicking outside
+            document.addEventListener('click', function(e) {
+                if (!e.target.closest('.nav-content') && 
+                    navMenu.classList.contains('active') && 
+                    !e.target.closest('.menu-toggle')) {
+                    navMenu.classList.remove('active');
+                    if (menuToggle) {
+                        menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+                    }
+                }
+            });
+            
+            // ===== BACK TO TOP BUTTON =====
+            if (backToTop) {
+                window.addEventListener('scroll', function() {
+                    if (window.pageYOffset > 300) {
+                        backToTop.classList.add('visible');
+                    } else {
+                        backToTop.classList.remove('visible');
+                    }
+                });
+                
+                backToTop.addEventListener('click', function() {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            }
+            
+            // ===== COURSE FILTERING =====
+            if (filterButtons.length > 0 && courseCards.length > 0) {
+                filterButtons.forEach(button => {
+                    button.addEventListener('click', function() {
+                        // Update active filter button
+                        filterButtons.forEach(btn => btn.classList.remove('active'));
+                        this.classList.add('active');
+                        
+                        const filter = this.getAttribute('data-filter');
+                        
+                        // Filter courses
+                        courseCards.forEach(card => {
+                            if (filter === 'all' || card.getAttribute('data-level') === filter) {
+                                card.style.display = 'block';
+                                setTimeout(() => {
+                                    card.style.opacity = '1';
+                                    card.style.transform = 'translateY(0)';
+                                }, 100);
+                            } else {
+                                card.style.opacity = '0';
+                                card.style.transform = 'translateY(20px)';
+                                setTimeout(() => {
+                                    card.style.display = 'none';
+                                }, 300);
+                            }
+                        });
+                    });
+                });
+            }
+            
+            // ===== FORM HANDLING =====
+            if (registrationForm) {
+                // Form Submission
+                registrationForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Get form values
+                    const formData = {
+                        nama: document.getElementById('nama').value,
+                        program: document.getElementById('program').value,
+                        nik: document.getElementById('nik').value,
+                        alamat: document.getElementById('alamat').value,
+                        whatsapp: document.getElementById('whatsapp').value,
+                        timestamp: new Date().toLocaleString()
+                    };
+                    
+                    // Basic validation
+                    if (!formData.nama || !formData.program || !formData.nik || !formData.alamat || !formData.whatsapp) {
+                        showMessage('error', 'Harap lengkapi semua field yang wajib diisi!');
+                        return;
+                    }
+                    
+                    // WhatsApp number validation
+                    if (!/^[0-9]{10,13}$/.test(formData.whatsapp)) {
+                        showMessage('error', 'Nomor WhatsApp tidak valid!');
+                        return;
+                    }
+                    
+                    // Show success message
+                    showMessage('success', 'Pendaftaran berhasil dikirim! Tim kami akan menghubungi Anda dalam 1x24 jam.');
+                    
+                    // Log data to console (for testing)
+                    console.log('Form Data Submitted:', formData);
+                    
+                    // Clear form
+                    this.reset();
+                });
+                
+                // Form Reset
+                if (resetFormBtn) {
+                    resetFormBtn.addEventListener('click', function() {
+                        registrationForm.reset();
+                        if (formMessage) {
+                            formMessage.style.display = 'none';
+                        }
+                    });
+                }
+                
+                // Show message function
+                function showMessage(type, text) {
+                    if (!formMessage) return;
+                    formMessage.textContent = text;
+                    formMessage.className = 'form-message ' + type;
+                    formMessage.style.display = 'block';
+                    
+                    // Auto hide after 5 seconds
+                    setTimeout(() => {
+                        formMessage.style.opacity = '0';
+                        setTimeout(() => {
+                            formMessage.style.display = 'none';
+                            formMessage.style.opacity = '1';
+                        }, 300);
+                    }, 5000);
+                }
+            }
+            
+            // ===== STATS COUNTER ANIMATION =====
+            const statsSection = document.querySelector('.stats-section');
+            const statNumbers = document.querySelectorAll('.stat-number');
+            
+            if (statsSection && statNumbers.length > 0) {
+                function animateCounter(element, target) {
+                    let count = 0;
+                    const increment = target / 100;
+                    const timer = setInterval(() => {
+                        count += increment;
+                        if (count >= target) {
+                            count = target;
+                            clearInterval(timer);
+                        }
+                        element.textContent = Math.floor(count);
+                    }, 20);
+                }
+                
+                function checkScroll() {
+                    const rect = statsSection.getBoundingClientRect();
+                    if (rect.top < window.innerHeight - 100) {
+                        statNumbers.forEach(stat => {
+                            const target = parseInt(stat.getAttribute('data-count') || stat.textContent);
+                            animateCounter(stat, target);
+                        });
+                        window.removeEventListener('scroll', checkScroll);
+                    }
+                }
+                
+                window.addEventListener('scroll', checkScroll);
+                checkScroll();
+            }
+            
+            // ===== DROPDOWN MOBILE FIX =====
+            const dropdowns = document.querySelectorAll('.dropdown');
+            dropdowns.forEach(dropdown => {
+                const link = dropdown.querySelector('.nav-link');
+                const menu = dropdown.querySelector('.dropdown-menu');
+                
+                if (link && menu) {
+                    link.addEventListener('click', function(e) {
+                        if (window.innerWidth <= 768) {
+                            e.preventDefault();
+                            e.stopPropagation();
+                            menu.classList.toggle('show');
+                        }
+                    });
+                    
+                    // Close dropdown when clicking outside
+                    document.addEventListener('click', function(e) {
+                        if (!dropdown.contains(e.target) && menu.classList.contains('show')) {
+                            menu.classList.remove('show');
+                        }
+                    });
+                }
+            });
+            
+            // ===== INITIALIZE =====
+            // Set current year in footer
+            const currentYear = new Date().getFullYear();
+            document.querySelectorAll('.footer-bottom p').forEach(p => {
+                p.innerHTML = p.innerHTML.replace('2023', currentYear);
+            });
+            
+            console.log('Tik Tak Top Course website initialized successfully!');
+        });
+    </script>
+</body>
+</html>
